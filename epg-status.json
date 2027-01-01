@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-31T15:17:22.618038+00:00",
+  "generated_at_utc": "2027-01-01T15:49:32.149099+00:00",
   "result": "success",
   "sources": [
     {
       "name": "EPG Source 1",
       "url": "https://i.mjh.nz/PlutoTV/ca.xml",
       "result": "downloaded",
-      "source_channels": 257,
-      "source_programmes": 6453,
-      "matched_channels": 95
+      "source_channels": 247,
+      "source_programmes": 6384,
+      "matched_channels": 94
     },
     {
       "name": "EPG Source 2",
       "url": "https://i.mjh.nz/PlutoTV/us.xml",
       "result": "downloaded",
-      "source_channels": 466,
-      "source_programmes": 9605,
+      "source_channels": 463,
+      "source_programmes": 9559,
       "matched_channels": 161
     },
     {
@@ -23,13 +23,13 @@
       "url": "https://i.mjh.nz/PlutoTV/gb.xml",
       "result": "downloaded",
       "source_channels": 182,
-      "source_programmes": 4170,
+      "source_programmes": 4196,
       "matched_channels": 55
     }
   ],
   "playlist_channels": 857,
   "matched_channels": 229,
-  "programme_count": 6896,
+  "programme_count": 6879,
   "unmatched_channels": [
     "24 Hour Free Movies (720p)",
     "Classic Cinema (240p) [Not 24/7]",
@@ -628,5 +628,5 @@
   ],
   "warnings": [],
   "output_file": "Guide.xml",
-  "output_bytes": 6138694
+  "output_bytes": 6104522
 }
